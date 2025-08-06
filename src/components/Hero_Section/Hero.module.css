@@ -1,0 +1,34 @@
+.glossy_button_blue {
+  background: linear-gradient(to bottom, #3b82f6, #1e3a8a); /* Blue gradient */
+  color: white;
+  padding: 0.5rem 1.25rem;
+  border-radius: 9999px;
+  font-weight: 500;
+  font-size: 1rem;
+  border: none;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4); /* Blue-ish glow */
+  position: relative;
+  overflow: hidden;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+/* Gloss overlay */
+.glossy_button_blue::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.4) 0%,
+    rgba(255, 255, 255, 0.1) 40%,
+    rgba(255, 255, 255, 0.05) 100%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
